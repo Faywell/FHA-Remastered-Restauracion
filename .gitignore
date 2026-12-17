@@ -1,0 +1,9 @@
+/Temporales/
+/Producto terminado/
+/Recursos en crudo/
+**/__pycache__/
+*.exe
+*.xp3
+*.pdb
+*.obj
+.env
