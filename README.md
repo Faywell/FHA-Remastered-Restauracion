@@ -6,6 +6,8 @@
 
 Necesitas el Remastered para PC y una instalación compatible de **Fate/hollow ataraxia (2005)**. Busca `data.xp3` en la carpeta principal de la edición de 2005, junto a los demás archivos `.xp3`. Conserva esos archivos en la misma carpeta para que el instalador pueda leerlos.
 
+Puedes buscar la edición compatible en `sukebei.nyaa.si` con el nombre exacto **«Fate/Hollow Ataraxia [English Patched, Voice Patch Final v1.0.0]»**.
+
 1. Cierra el Remastered y abre `Fate-hollow-ataraxia-Restauracion.exe`.
 2. En el primer selector, elige el `data.xp3` de la edición de 2005. En el segundo, elige `obb\pack00m.bin` del Remastered. En Steam puedes abrir la carpeta desde **Biblioteca → clic derecho sobre el juego → Administrar → Ver archivos locales**.
 3. Selecciona **Gráficos originales de 2005** o **Gráficos sin mosaicos**, según los archivos de tu edición.
