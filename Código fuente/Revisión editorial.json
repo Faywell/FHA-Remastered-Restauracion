@@ -174,7 +174,7 @@
       "id": "33346",
       "columna": "text",
       "fuente_inglesa": "\"I don't like this because you act so childish!\"",
-      "traduccion": "«¡Estoy molesta porque me hace parecer una niña!»."
+      "traduccion": "«¡No me gusta que te portes como un niño!»."
     },
     {
       "id": "33347",
@@ -463,7 +463,7 @@
       "id": "33396",
       "columna": "text",
       "fuente_inglesa": "\"...I want you to retract or at least compromise on that last rule.\"",
-      "traduccion": "«No… Te pido que retires al menos esa última regla o que lleguemos a un acuerdo»."
+      "traduccion": "«…Quiero que retires esa última regla o que, al menos, cedas un poco»."
     },
     {
       "id": "33397",
@@ -649,7 +649,7 @@
       "id": "33428",
       "columna": "text",
       "fuente_inglesa": "Making fun of me, I can't believe you! [wait canskip=0 time=600][fadein time=50 storage=white textoff=0][shock vmax=15 hmax=5 time=700 count=3][se storage=se040.wav][fadein time=100 storage=bh04(fd)a_i textoff=0] So insensitive! [wait canskip=0 time=600][fadein time=50 storage=white textoff=0][shock vmax=15 hmax=5 time=700 count=3][se storage=se040.wav][fadein time=100 storage=bh04(fd)a_i textoff=0] You blockhead! [wait canskip=0 time=600][fadein time=50 storage=white textoff=0][shock vmax=15 hmax=5 time=700 count=3][se storage=se040.wav][fadein time=100 storage=bh04(fd)a_i textoff=0] You dunce![wait canskip=0 time=600][fadein time=50 storage=white textoff=0][shock vmax=15 hmax=5 time=700 count=3][fadein time=50 storage=bh04(fd)a_i textoff=0][se storage=se215.wav][fadein time=800 storage=white textoff=0] You're so clueless!\"",
-      "traduccion": "¡Increíble, encima me menosprecias! [wait canskip=0 time=600][fadein time=50 storage=white textoff=0][shock vmax=15 hmax=5 time=700 count=3][se storage=se040.wav][fadein time=100 storage=bh04(fd)a_i textoff=0]¡Insensible! [wait canskip=0 time=600][fadein time=50 storage=white textoff=0][shock vmax=15 hmax=5 time=700 count=3][se storage=se040.wav][fadein time=100 storage=bh04(fd)a_i textoff=0]¡Inútil! [wait canskip=0 time=600][fadein time=50 storage=white textoff=0][shock vmax=15 hmax=5 time=700 count=3][se storage=se040.wav][fadein time=100 storage=bh04(fd)a_i textoff=0]¡Tarado! [wait canskip=0 time=600][fadein time=50 storage=white textoff=0][shock vmax=15 hmax=5 time=700 count=3][fadein time=50 storage=bh04(fd)a_i textoff=0][se storage=se215.wav][fadein time=800 storage=white textoff=0]¡Idiota!»."
+      "traduccion": "¡No puedo creer que te burles de mí! [wait canskip=0 time=600][fadein time=50 storage=white textoff=0][shock vmax=15 hmax=5 time=700 count=3][se storage=se040.wav][fadein time=100 storage=bh04(fd)a_i textoff=0]¡Insensible! [wait canskip=0 time=600][fadein time=50 storage=white textoff=0][shock vmax=15 hmax=5 time=700 count=3][se storage=se040.wav][fadein time=100 storage=bh04(fd)a_i textoff=0]¡Inútil! [wait canskip=0 time=600][fadein time=50 storage=white textoff=0][shock vmax=15 hmax=5 time=700 count=3][se storage=se040.wav][fadein time=100 storage=bh04(fd)a_i textoff=0]¡Tarado! [wait canskip=0 time=600][fadein time=50 storage=white textoff=0][shock vmax=15 hmax=5 time=700 count=3][fadein time=50 storage=bh04(fd)a_i textoff=0][se storage=se215.wav][fadein time=800 storage=white textoff=0]¡Idiota!»."
     },
     {
       "id": "33429",
@@ -883,7 +883,7 @@
       "id": "33469",
       "columna": "text",
       "fuente_inglesa": "IS she excited to be undressed by someone else, or anxious that her resolve is wavering?[lr]",
-      "traduccion": "No sé si le excita que la desvista o si se impacienta porque se había preparado y la dejé a medias.[lr]"
+      "traduccion": "No sé si le excita que la desvista o si se inquieta porque le flaquea la determinación.[lr]"
     },
     {
       "id": "33470",
@@ -5441,7 +5441,7 @@
       "id": "34239",
       "columna": "text",
       "fuente_inglesa": "...But that's just like Tohsaka. I can't help but love her for it.",
-      "traduccion": "Esa temeridad es tan propia de Tohsaka. Y, para mi desgracia, es justo así como más la quiero."
+      "traduccion": "…Pero así es Tohsaka. No puedo evitar quererla por eso."
     },
     {
       "id": "34240",
@@ -9942,13 +9942,13 @@
       "id": "35242",
       "columna": "text",
       "fuente_inglesa": "I can't believe you showed Senpai dirty dreams[lr]",
-      "traduccion": "Hiciste que Senpai tuviera sueños eróticos[lr]"
+      "traduccion": "No puedo creer que le mostraras esos sueños subidos de tono a Senpai[lr]"
     },
     {
       "id": "35243",
       "columna": "text",
       "fuente_inglesa": "while you drank his blood.\"[lr]",
-      "traduccion": "para poder lamerle la sangre mientras dormía».[lr]"
+      "traduccion": "mientras le bebías la sangre».[lr]"
     },
     {
       "id": "35244",
@@ -11922,7 +11922,7 @@
       "id": "30046",
       "columna": "text",
       "fuente_inglesa": "I know how much she loves rubbing salt in people's wounds, so there's no way she'd leave and pass up a chance to torment that weirdo.",
-      "traduccion": "Sé cuánto le gusta echar sal en las heridas de los demás, así que no se iría dejando pasar la oportunidad de atormentar a ese [ruby text=大餐 char=3]tipo raro.",
+      "traduccion": "Sé lo mucho que le gusta echar sal en las heridas. No va a irse y perder la oportunidad de atormentar a ese [ruby text=大餐 char=3]tipo raro.",
       "ruby": [
         {
           "marca": "[ruby text=大餐 char=3]",
