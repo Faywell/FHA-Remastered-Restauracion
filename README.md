@@ -31,7 +31,7 @@ Cierra el juego y selecciona `obb\pack00m.bin` en el instalador.
 
 ## Descargar
 
-**Archivo** `Fate-hollow-ataraxia-Restauracion.exe` · [Release de GitHub](https://github.com/Faywell/FHA-Remastered-Restauracion/releases/latest) · [MediaFire](https://www.mediafire.com/file/0jhf2jh8iayc8ot/Fate-hollow-ataraxia-Restauracion.exe/file)
+**Archivo** `Fate-hollow-ataraxia-Restauracion.exe` · [GitHub v1.0.1](https://github.com/Faywell/FHA-Remastered-Restauracion/releases/tag/v1.0.1) · [MediaFire v1.0.1](https://www.mediafire.com/file/0jhf2jh8iayc8ot/Fate-hollow-ataraxia-Restauracion.exe/file)
 
 ## Créditos
 
